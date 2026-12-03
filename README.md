@@ -19,6 +19,16 @@ i am a final-year cyber security
 
 ## 🏆 Certificates
 
+| Certificate Name | Provider |
+|:---|---:|
+| Certified in Cyber Security (CC) | ISC2 |
+| Google Cybersecurity Professional Certificate | Google x Coursera |
+| Advanced Network Security | LearnQuest x Coursera |
+| Certified in Computer Networking, Cybersecurity and Ethical Hacking | Cisco |
+| Certified Cyber Security Analyst (C3SA) | CyberWarFare Labs |
+| Blue Team Fundamentals | CyberWarFare Labs |
+| Cybersecurity Fundamentals Associate | OPSWAT Academy |
+
 ## 💼 Experience
 
 ## 🎓 Education
