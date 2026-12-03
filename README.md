@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 
 ## ❓ $whoami
 
-i am a final-year cyber security 
+I'm a final-year Cyber Security undergraduate focused on web application and API security. I spend my time finding and fixing common security flaws—like the OWASP Top 10—using tools like Burp Suite, Nmap, Wireshark, and Kali Linux. Outside of my degree, I'm ranked in the Top 1% globally on TryHackMe (350+ rooms completed), practice on PortSwigger Web Security Academy labs, play CTFs, hunt bugs independently, and build custom Python security tools. I'm currently looking for an entry-level penetration testing or security analyst role where I can help teams secure their applications.
 
 ## 🏆 Certificates
 
@@ -48,3 +48,10 @@ i am a final-year cyber security
 | Secure Password Generator | Built a secure Python CLI password generator using the secrets module, featuring customizable batch generation, strength estimation, input validation, and clipboard integration. | Python, Bash, `secret` |
 | Quick Port Scanner | Built a high-speed Python CLI port scanner with configurable concurrency, supporting async, TCP Connect, and stealth SYN scans alongside automated service, OS, and firewall detection. | Bash, Python |
 | Web Scraper | Built an optimized Python CLI web scraper using Requests and BeautifulSoup for automated data extraction, featuring multi-format export (CSV, JSON) and robust error handling for network timeouts and malformed HTML. | Python, `Requests` `BeautifulSoup`, Bash |
+
+
+## 📫 Let's connect
+GitHub
+LinkedIn
+Twitter
+TryHackMe
