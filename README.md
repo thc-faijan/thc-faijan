@@ -60,9 +60,7 @@ LinkedIn
 Twitter
 TryHackMe
 
-![Static Badge](https://img.shields.io/badge/LinkedIn)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/thc-faijan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn)](https://linkedin.com/in/thc-faijan)
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Connect-blue)](https://TryhackMe.com/p/thc-faijan)
 
