@@ -61,3 +61,5 @@ Twitter
 TryHackMe
 
 ![Static Badge](https://img.shields.io/badge/LinkedIn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/thc-faijan)
+
