@@ -15,10 +15,17 @@ Here are some ideas to get you started:
 
 ## ❓ $whoami
 
+i am a final-year cyber security 
+
 ## 🏆 Certificates
 
 ## 💼 Experience
 
 ## 🎓 Education
+
+|---|---|
+|University | Course |
+|The ICFAI University | Bachelor of Computer Applications |
+|---|---|
 
 ## 🎯 Projects
