@@ -23,9 +23,9 @@ i am a final-year cyber security
 
 ## 🎓 Education
 
-|---|---|
-|The ICFAI University | Bachelor of Computer Applications |
-| Specialization | Cyber Security |
+|----------------------|-----------------------------------|
+| The ICFAI University | Bachelor of Computer Applications |
+| Specialization       | Cyber Security                    |
 |---|---|
 
 ## 🎯 Projects
