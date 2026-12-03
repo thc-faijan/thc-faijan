@@ -65,3 +65,10 @@ TryHackMe
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Connect-blue)](https://TryhackMe.com/p/thc-faijan)
 
 [![Twitter](https://img.shields.io/badge/Twitter-Connect-brightgreen)](https://twitter.com/thc_faijan)
+
+
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#)
+
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+
+[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](#)
