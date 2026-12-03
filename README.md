@@ -31,7 +31,7 @@ I'm a final-year Cyber Security undergraduate focused on web application and API
 
 ## 🏆 Achievements
 
-
+![TryHackMe Profile](assets/Screenshot.png)
 
 ## 💼 Experience
 
