@@ -59,3 +59,5 @@ GitHub
 LinkedIn
 Twitter
 TryHackMe
+
+![Static Badge](https://img.shields.io/badge/LinkedIn)
