@@ -64,4 +64,4 @@ TryHackMe
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Connect-blue)](https://TryhackMe.com/p/thc-faijan)
 
-[![Twitter](https://img.shields.io/badge/Twitter-Connect-blue)](https://twitter.com/thc_faijan)
+[![Twitter](https://img.shields.io/badge/Twitter-Connect-brightgreen)](https://twitter.com/thc_faijan)
