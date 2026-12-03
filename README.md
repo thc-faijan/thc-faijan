@@ -31,6 +31,10 @@ i am a final-year cyber security
 
 ## 💼 Experience
 
+| Organization | Job title | Location | Location type | Employment type | Duration |
+| :--- |:---:|:---:|:---:|:---:|---:|
+| ShadowFox | Cyber Security | Chennai | Remote | Internship | 08.2026 - 09.2026 |
+
 ## 🎓 Education
 
 | University           | Course                            | Specialization | Place | Duration |
