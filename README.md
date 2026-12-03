@@ -45,6 +45,12 @@ i am a final-year cyber security
 
 | Project Name | Description | Technology used |
 | :---| :---: | ---: |
-| Secure Password Generator | Built a secure Python CLI password generator using the secrets module, featuring customizable batch generation, strength estimation, input validation, and clipboard integration. | Python, Bash, `secret` |
+| Secure Password Generator | Built a terminal-based password
+generator in Python using the secrets
+module for cryptographically secure
+generation. Features customizable
+parameters, strength estimation, batch
+generation, clipboard integration, and
+input validation. | Python, Bash, `secret` |
 | Quick Port Scanner | built | Bash, Python |
 | Web Scraper | Built | Python, `Requests` `BeautifulSoup`, Bash |
