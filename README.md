@@ -20,7 +20,7 @@ i am a final-year cyber security
 ## 🏆 Certificates
 
 | Certificate Name | Provider |
-|:---|---:|
+|:---|:---|
 | Certified in Cyber Security (CC) | ISC2 |
 | Google Cybersecurity Professional Certificate | Google x Coursera |
 | Advanced Network Security | LearnQuest x Coursera |
@@ -32,13 +32,19 @@ i am a final-year cyber security
 ## 💼 Experience
 
 | Organization | Job title | Location | Location type | Employment type | Duration |
-| :--- |:---:|:---:|:---:|:---:|---:|
+| :---: |:---:|:---:|:---:|:---:|:---:|
 | ShadowFox | Cyber Security | Chennai | Remote | Internship | 08.2026 - 09.2026 |
 
 ## 🎓 Education
 
-| University           | Course                            | Specialization | Place | Duration |
-|:---|:---:|:---:|:---:|---:|
+| University | Course | Specialization | Place | Duration |
+|:---:|:---:|:---:|:---:|:---:|
 | The ICFAI University | Bachelor of Computer Applications | Cyber Security | Ranchi, Jharkhand | 06-2026 - Current |
 
 ## 🎯 Projects
+
+| Project Name | Description | Technology used |
+| :---| :---: | ---: |
+| Secure Password Generator | built | Python, Bash, `secret` |
+| Quick Port Scanner | built | Bash, Python |
+| Web Scraper | Built | Python, `Requests` `BeautifulSoup`, Bash |
