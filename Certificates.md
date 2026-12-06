@@ -13,3 +13,4 @@
 | Advance Network Security | Coursera | [![Advance](Certificates/Advance-Network-Security.jpg)](Certificates/Advance-Network-Security.jpg) |
 | Google Cybersecurity | Coursera | [![Google](Certificates/Google-Cyber-Security.jpg)](Certificates/Google-Cyber-Security.jpg) |
 | Certified Cybersecurity Foundations | Hackviser | [![CORE](Certificates/CORE.jpg)](Certificates/CORE.jpg) |
+| Certified In Cybersecurity (CC) | ISC2 | [![CC](Certificates/CC.png](Certificates/CC.png) |
