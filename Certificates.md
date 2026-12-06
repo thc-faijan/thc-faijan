@@ -16,7 +16,7 @@
 | Certified In Cybersecurity (CC) | ISC2 | [![CC](Certificates/CC.png)](Certificates/CC.png) |
 | CC Course Conclusion and Final Assessment | ISC2 | [![Final](Certificates/Final.png)](Certificates/Final.png) |
 | AI 100: Fundamentals | TCM Security | [![AI](Certificates/AI.jpg)](Certificates/AI.jpg) |
-| Practical Help Desk | [![Help Desk](Certificates/Help-Desk.jpg)](Certificates/Help-Desk.jpg) |
+| Practical Help Desk | TCM Security | [![Help Desk](Certificates/Help-Desk.jpg)](Certificates/Help-Desk.jpg) |
 | Linux 100: Fundamentals | TCM Security | [![Linux](Certificates/Linux.jpg)](Certificates/Linux.jpg) |
-| Programming 100: Fundamentals | TCM Security | [![Pro 100](Certificates/Pro100 .jpg)](Certificates/Pro100 .jpg) |
+| Programming 100: Fundamentals | TCM Security | [![Pro100](Certificates/Pro100 .jpg)](Certificates/Pro100 .jpg) |
 | Practical Security Fundamentals | TCM Security | [![Security](Certificates/Security.jpg)](Certificates/Security.jpg) |
