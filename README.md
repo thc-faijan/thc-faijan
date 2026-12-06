@@ -19,8 +19,8 @@ I'm a final-year Cyber Security undergraduate focused on web application and API
 
 ## 🏆 Certificates
 
-| Certificate Name | Provider | Link |
-|:---|:---|:---|
+| Certificate Name | Provider |
+|:---|:---|
 | Certified in Cyber Security (CC) | ISC2 |
 | Google Cybersecurity Professional Certificate | Google x Coursera |
 | Advanced Network Security | LearnQuest x Coursera |
@@ -28,12 +28,12 @@ I'm a final-year Cyber Security undergraduate focused on web application and API
 | Certified Cyber Security Analyst (C3SA) | CyberWarFare Labs |
 | Blue Team Fundamentals | CyberWarFare Labs |
 | Cybersecurity Fundamentals Associate | OPSWAT Academy |
-| Learn How to Find a Programming Job | Boot.dev | [![Boot.dev Learn How to Find a Programming Job certificate](https://api.boot.dev/v1/static/certificate/264a31d8-cd76-4d68-b432-b90285690d97)](https://www.boot.dev/certificates/264a31d8-cd76-4d68-b432-b90285690d97) |
+| Learn How to Find a Programming Job | Boot.dev | 
 
 ## 🏆 Achievements
 
 | Side 1 | Side 2 |
-| :---: | :--- |
+| :---: | :---: |
 | ![TryHackMe Profile](assets/Screenshot.png) | ![TryHackMe Profile](assets/Screenshot.png) |
 
  
