@@ -7,3 +7,6 @@
 | Git Version Control for Beginners | CodeSignal | [![Git](Certificates/Git.png)](Certificates/Git.png) |
 | Mastering Shell Scripting with Bash | CodeSignal | [![Bash](Certificates/Bash.png)](Certificates/Bash.png) |
 | Introduction to Programming with Python | CodeSignal | [![Python](Certificates/Python.png)](Certificates/Python.png) |
+| Ethical Hacker | cisco |[![Hacker](Certificates/Ethical_Hacker.jpg)](Certificates/Ethical_Hacker.jpg) |
+| Network Security | cisco | [![Network](Certificates/Networking_Basics.jpg)](Certificates/Networking_Basics.jpg) |
+| Introduction to Cybersecurity | cisco | [![Cyber](Certificates/Introduction_to_Cybersecurity.jpg)](Certificates/Introduction_to_Cybersecurity.jpg) |
