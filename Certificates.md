@@ -14,4 +14,4 @@
 | Google Cybersecurity | Coursera | [![Google](Certificates/Google-Cyber-Security.jpg)](Certificates/Google-Cyber-Security.jpg) |
 | Certified Cybersecurity Foundations | Hackviser | [![CORE](Certificates/CORE.jpg)](Certificates/CORE.jpg) |
 | Certified In Cybersecurity (CC) | ISC2 | [![CC](Certificates/CC.png](Certificates/CC.png) |
-| CC Course Conclusion and Final Assessment | ISC2 | [![CC](Certificates/Final.png](Certificates/Final.png) |
+| CC Course Conclusion and Final Assessment | ISC2 | [![Final](Certificates/Final.png](Certificates/Final.png) |
