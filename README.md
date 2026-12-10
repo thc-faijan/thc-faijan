@@ -40,7 +40,7 @@ I'm a final-year Cyber Security undergraduate focused on web application and API
 
 [![TryHackMe](https://shields.io/p/ThcFaijan-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ThcFaijan)
 
-
+![tryhackme stats](https://raw.githubusercontent.com/ThcFaijan/ThcFaijan/master/assets/thm_propic.png)
 
  
 
