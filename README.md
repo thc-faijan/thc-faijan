@@ -36,7 +36,7 @@ I'm a final-year Cyber Security undergraduate focused on web application and API
 | :---: | :---: |
 | ![TryHackMe Profile](assets/Screenshot.png) | ![TryHackMe Profile](assets/Screenshot.png) |
 
-[![Boot.dev Learn How to Find a Programming Job certificate][<script src="https://tryhackme.com/badge/t/c31184e01ea01561de1116605a0eccc36d4ecaaf9a240e531809f8193a05a9695c93203da899435dab9e9d53db74c253?theme=dark"></script>]
+[![TryHackMe][<script src="https://tryhackme.com/badge/t/c31184e01ea01561de1116605a0eccc36d4ecaaf9a240e531809f8193a05a9695c93203da899435dab9e9d53db74c253?theme=dark"></script>](<script src="https://tryhackme.com/badge/t/c31184e01ea01561de1116605a0eccc36d4ecaaf9a240e531809f8193a05a9695c93203da899435dab9e9d53db74c253?theme=dark"></script>)
 
 
 
